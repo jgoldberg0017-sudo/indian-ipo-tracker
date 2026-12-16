@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IPO Pulse Terminal — Live Indian IPO Tracker</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    @media (max-width: 639px) {
+      body { overflow-x: hidden; }
+      header { position: sticky; }
+      main { padding-top: 1rem; }
+      #detailDrawerPanel { max-width: 100%; }
+      #detailDrawerPanel .drawer-header-title { font-size: 1rem; }
+      #drawerBody { padding: 1rem; }
+    }
+    @media (min-width: 640px) {
+      #detailDrawerPanel { width: min(42rem, 92vw); }
+    }
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.35); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.55); }
+    @keyframes drawerSlideIn { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: translateX(0); } }
+    .drawer-enter { animation: drawerSlideIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-[#090d16] dark:text-slate-100 antialiased selection:bg-emerald-500/20 selection:text-emerald-500 min-h-screen flex flex-col">
+
+  <!-- Welcome Splash -->
+  <div id="welcomeSplash" class="fixed inset-0 z-[100] flex items-center justify-center bg-[#090d16] px-6 transition-opacity duration-500" role="dialog" aria-label="Welcome message">
+    <div class="text-center animate-pulse">
+      <div class="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white shadow-lg shadow-emerald-500/20">
+        <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8" />
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17 7h4v4" />
+        </svg>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">Welcome to IPO Pulse</h1>
+      <p class="mt-2 text-sm text-slate-400">Developed by <span class="font-semibold text-emerald-400">Smit J Makwana</span></p>
+    </div>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 border-b border-slate-200/80 dark:border-slate-800/90 bg-white/90 dark:bg-[#0b101b]/90 backdrop-blur-md">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2 sm:gap-3">
+      <!-- Brand -->
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-md shadow-emerald-500/20 shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 7h4v4" />
+          </svg>
+        </div>
+        <div class="truncate">
+          <div class="flex items-center gap-2">
+            <span class="font-bold text-base sm:text-lg tracking-tight text-slate-900 dark:text-white">IPO Pulse</span>
+            <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+              LIVE INDIAN IPO FEED
+            </span>
+          </div>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400 truncate">
+            Mainboard (EQ) • SME • Debt IPOs • Subscription &amp; GMP Tracker
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Actions -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <button
+          id="refreshBtn"
+          onclick="fetchIpos(true)"
+          title="Refresh IPO feed"
+          class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/80 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 transition-colors"
+        >
+          <svg id="refreshIcon" class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+          </svg>
+          <span class="hidden md:inline">Refresh</span>
+        </button>
+
+        <button
+          onclick="openDeployModal()"
+          title="Endpoint Settings"
+          class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/80 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 transition-colors"
+        >
+          <svg class="w-4 h-4 text-sky-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+          <span class="hidden sm:inline">API Settings</span>
+        </button>
+
+        <button
+          id="watchlistFilterBtn"
+          onclick="toggleWatchlistOnly()"
+          class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl text-xs font-semibold border transition-all border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/80 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200"
+        >
+          <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+          </svg>
+          <span class="hidden sm:inline">Watchlist</span>
+          <span id="watchlistCountBadge" class="px-1.5 py-0.5 text-[11px] font-mono font-bold rounded-md bg-amber-500/15 text-amber-600 dark:text-amber-400 tabular-nums">
+            0
+          </span>
+        </button>
+
+        <button
+          id="themeToggleBtn"
+          onclick="toggleTheme()"
+          aria-label="Toggle color theme"
+          class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/80 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors"
+          title="Switch Light / Dark Theme"
+        >
+          <svg class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <svg class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Live / Demo Mode Status Banner -->
+  <div id="feedStatusBanner" class="border-b border-amber-500/25 bg-amber-500/10 text-amber-950 dark:text-amber-200">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex items-center gap-2 flex-wrap">
+        <span id="feedModeBadge" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-mono font-bold bg-amber-500/20 text-amber-800 dark:text-amber-300 border border-amber-500/30">
+          <span id="feedModeDot" class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+          <span id="feedModeLabel">DEMO / FALLBACK MODE</span>
+        </span>
+        <span id="feedStatusDetail" class="text-slate-700 dark:text-slate-300">
+          Connecting to <code class="font-mono text-[11px] px-1 py-0.5 rounded bg-black/5 dark:bg-white/10">/api/ipos</code>...
+        </span>
+      </div>
+      <div class="flex items-center gap-3 font-mono text-[11px] text-slate-600 dark:text-slate-400 tabular-nums">
+        <span id="endpointDisplay">Endpoint: /api/ipos</span>
+        <span>•</span>
+        <span id="lastSyncedDisplay">Synced: Just now</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Workspace -->
+  <main class="flex-1 max-w-[1440px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+
+    <!-- 1. KPI Summary Cards -->
+    <section aria-label="IPO Market KPIs" class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <div class="rounded-2xl bg-white dark:bg-[#111827] border border-slate-200/80 dark:border-slate-800 p-4 shadow-sm">
+        <div class="flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+          <span>Open IPOs</span>
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+        </div>
+        <div id="kpiOpenCount" class="mt-2 text-2xl sm:text-3xl font-bold font-mono text-slate-900 dark:text-white tabular-nums">0</div>
+        <div class="mt-1 text-[11px] text-emerald-600 dark:text-emerald-400 font-medium">Bidding currently active</div>
+      </div>
+
+      <div class="rounded-2xl bg-white dark:bg-[#111827] border border-slate-200/80 dark:border-slate-800 p-4 shadow-sm">
+        <div class="flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+          <span>Upcoming IPOs</span>
+          <span class="font-mono text-[11px] text-sky-500">PIPELINE</span>
+        </div>
+        <div id="kpiUpcomingCount" class="mt-2 text-2xl sm:text-3xl font-bold font-mono text-slate-900 dark:text-white tabular-nums">0</div>
+        <div class="mt-1 text-[11px] text-sky-600 dark:text-sky-400 font-medium">Scheduled opening dates</div>
+      </div>
+
+      <div class="rounded-2xl bg-white dark:bg-[#111827] border border-slate-200/80 dark:border-slate-800 p-4 shadow-sm">
+        <div class="flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+          <span>High Subscription</span>
+          <span class="font-mono text-[11px] text-violet-500">DEMAND</span>
+        </div>
+        <div id="kpiHighSub" class="mt-2 text-2xl sm:text-3xl font-bold font-mono text-slate-900 dark:text-white tabular-nums">0.0x</div>
+        <div id="kpiHighSubTicker" class="mt-1 text-[11px] text-slate-500 dark:text-slate-400 truncate">Peak oversubscription</div>
+      </div>
+
+      <div class="rounded-2xl bg-white dark:bg-[#111827] border border-slate-200/80 dark:border-slate-800 p-4 shadow-sm">
+        <div class="flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+          <span>Avg GMP / Listing Gain</span>
+          <span class="font-mono text-[11px] text-emerald-500">GAIN</span>
+        </div>
+        <div id="kpiAvgGain" class="mt-2 text-2xl sm:text-3xl font-bold font-mono text-emerald-600 dark:text-emerald-400 tabular-nums">+0.0%</div>
+        <div class="mt-1 text-[11px] text-slate-500 dark:text-slate-400">Listing gain &amp; mean GMP</div>
+      </div>
+    </section>
+
+    <!-- 2. Search & Filter Toolbar -->
+    <section aria-label="IPO Search and Filters" class="rounded-2xl bg-white dark:bg-[#111827] border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-4">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <div class="relative flex-1 max-w-xl">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+          </svg>
+          <input
+            id="searchInput"
+            type="text"
+            oninput="handleFilterChange()"
+            placeholder="Search company name, NSE/BSE symbol, or slug..."
+            class="w-full pl-10 pr-9 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700/80 text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/40 focus:border-emerald-500 transition-all"
+          />
+          <button
+            id="clearSearchBtn"
+            onclick="clearSearch()"
+            class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 rounded-md"
+            title="Clear search"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between sm:justify-end gap-2.5">
+          <button
+            onclick="resetFilters()"
+            class="px-3 py-2 rounded-xl text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-700 transition-colors"
+          >
+            Reset Filters
+          </button>
+
+          <div class="inline-flex items-center bg-slate-100 dark:bg-slate-800/90 p-1 rounded-xl border border-slate-200/70 dark:border-slate-700/70">
+            <button
+              id="viewTableBtn"
+              onclick="setViewMode('table')"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm"
+            >
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+              <span>Table</span>
+            </button>
+            <button
+              id="viewCardBtn"
+              onclick="setViewMode('card')"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
+            >
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+              </svg>
+              <span>Cards</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-3 pt-3 border-t border-slate-100 dark:border-slate-800/80">
+        <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter by IPO Status">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mr-1">Status:</span>
+          <button data-status="ALL" onclick="setStatusFilter('ALL')" class="status-pill px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-slate-900 dark:bg-emerald-500 text-white dark:text-slate-950">All</button>
+          <button data-status="OPEN" onclick="setStatusFilter('OPEN')" class="status-pill px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">Open</button>
+          <button data-status="UPCOMING" onclick="setStatusFilter('UPCOMING')" class="status-pill px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">Upcoming</button>
+          <button data-status="CLOSED" onclick="setStatusFilter('CLOSED')" class="status-pill px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">Closed</button>
+          <button data-status="LISTED" onclick="setStatusFilter('LISTED')" class="status-pill px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">Listed</button>
+          <button data-status="ANNOUNCED" onclick="setStatusFilter('ANNOUNCED')" class="status-pill px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">Announced</button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <div class="flex items-center gap-1.5">
+            <label for="segmentSelect" class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Segment:</label>
+            <select
+              id="segmentSelect"
+              onchange="handleFilterChange()"
+              class="px-3 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 text-xs font-medium text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500/40"
+            >
+              <option value="ALL">All Segments</option>
+              <option value="EQ">Mainboard</option>
+              <option value="SME">SME</option>
+              <option value="DEBT">Debt</option>
+            </select>
+          </div>
+
+          <div class="flex items-center gap-1.5">
+            <label for="sourceSelect" class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Exchange:</label>
+            <select
+              id="sourceSelect"
+              onchange="handleFilterChange()"
+              class="px-3 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 text-xs font-medium text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500/40"
+            >
+              <option value="ALL">All (NSE/BSE)</option>
+              <option value="nse">NSE</option>
+              <option value="bse">BSE</option>
+            </select>
+          </div>
+
+          <div class="flex items-center gap-1.5">
+            <label for="sortSelect" class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Sort:</label>
+            <select
+              id="sortSelect"
+              onchange="handleFilterChange()"
+              class="px-3 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 text-xs font-medium text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500/40"
+            >
+              <option value="default">Default Order</option>
+              <option value="subDesc">Subscription (High → Low)</option>
+              <option value="gmpDesc">GMP Mean (High → Low)</option>
+              <option value="issueDesc">Issue Size (High → Low)</option>
+              <option value="minAmtAsc">Min. Amount (Low → High)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 px-1">
+      <div id="resultsSummary" class="font-medium">Loading IPOs...</div>
+      <div class="hidden sm:block">Click any IPO to open detail drawer, schedule, subscription, GMP &amp; lot calculator</div>
+    </div>
+
+    <div id="loadingSkeleton" class="hidden space-y-3">
+      <div class="h-14 rounded-2xl bg-slate-200/70 dark:bg-slate-800/60 animate-pulse"></div>
+      <div class="h-14 rounded-2xl bg-slate-200/70 dark:bg-slate-800/60 animate-pulse"></div>
+      <div class="h-14 rounded-2xl bg-slate-200/70 dark:bg-slate-800/60 animate-pulse"></div>
+    </div>
+
+    <!-- 3A. Table View -->
+    <section id="tableViewContainer" class="rounded-2xl bg-white dark:bg-[#111827] border border-slate-200/80 dark:border-slate-800 shadow-sm overflow-hidden">
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-slate-200 dark:border-slate-800 bg-slate-50/90 dark:bg-slate-900/60 text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+              <th class="py-3.5 pl-4 pr-2 w-10 text-center">Watch</th>
+              <th class="py-3.5 px-3">Company &amp; Symbol</th>
+              <th class="py-3.5 px-3">Segment</th>
+              <th class="py-3.5 px-3">Status</th>
+              <th class="py-3.5 px-3 text-right">Price Band</th>
+              <th class="py-3.5 px-3 text-right">Min. Inv. / Lot</th>
+              <th class="py-3.5 px-3 text-right">Issue Size</th>
+              <th class="py-3.5 px-3">Open – Close</th>
+              <th class="py-3.5 px-3">Listing / Gain</th>
+              <th class="py-3.5 px-3 text-right">Sub.</th>
+              <th class="py-3.5 px-3 text-right">GMP</th>
+              <th class="py-3.5 pl-3 pr-4 text-right">Est. Profit</th>
+            </tr>
+          </thead>
+          <tbody id="ipoTableBody" class="divide-y divide-slate-100 dark:divide-slate-800/80 text-sm"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 3B. Card View -->
+    <section id="cardViewContainer" class="hidden grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></section>
+
+    <!-- Empty State -->
+    <div id="emptyStateBox" class="hidden rounded-2xl bg-white dark:bg-[#111827] border border-slate-200/80 dark:border-slate-800 p-12 text-center">
+      <h3 class="text-base font-semibold text-slate-900 dark:text-white">No IPOs match your filters</h3>
+      <p class="text-sm text-slate-500 dark:text-slate-400 mt-1 max-w-md mx-auto">
+        Try clearing search text, switching status/segment filters, or disabling Watchlist-only mode.
+      </p>
+      <button
+        onclick="resetFilters()"
+        class="mt-4 inline-flex items-center px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white transition-colors"
+      >
+        Reset Filters
+      </button>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200/80 dark:border-slate-800/90 bg-white/70 dark:bg-[#0b101b]/70 mt-12">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+      <div>
+        <strong>IPO Pulse Terminal</strong> • Cached backend feed + informational market metrics.
+      </div>
+      <div class="font-mono text-[11px]">
+        Watchlist &amp; Endpoint saved locally
+      </div>
+    </div>
+  </footer>
+
+  <!-- 4. IPO Detail Slide-Over Drawer -->
+  <div id="detailDrawerBackdrop" class="fixed inset-0 z-50 hidden bg-slate-950/65" onclick="closeDetailDrawer()">
+    <aside
+      id="detailDrawerPanel"
+      onclick="event.stopPropagation()"
+      class="drawer-enter fixed right-0 top-0 bottom-0 w-full max-w-2xl bg-white dark:bg-[#0f1624] border-l border-slate-200 dark:border-slate-800 shadow-2xl flex flex-col overflow-hidden"
+      aria-modal="true"
+      role="dialog"
+      aria-labelledby="drawerCompanyTitle"
+    >
+      <div class="px-5 sm:px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-start justify-between gap-3 bg-slate-50/80 dark:bg-slate-900/60">
+        <div class="flex items-start gap-3 min-w-0">
+          <div id="drawerLogoBox" class="w-11 h-11 rounded-xl bg-slate-200 dark:bg-slate-800 border border-slate-300/60 dark:border-slate-700 flex items-center justify-center shrink-0 overflow-hidden font-mono text-xs font-bold text-slate-600 dark:text-slate-300">
+            IPO
+          </div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span id="drawerSymbolBadge" class="font-mono text-xs font-bold px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">SYM</span>
+              <span id="drawerTypeBadge" class="text-xs font-mono font-semibold px-2 py-0.5 rounded-md bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300">EQ</span>
+              <span id="drawerStatusSlot"></span>
+            </div>
+            <h2 id="drawerCompanyTitle" class="mt-1 text-lg sm:text-xl font-bold text-slate-900 dark:text-white truncate">Company Name</h2>
+            <p id="drawerDatesSubline" class="text-xs font-mono text-slate-500 dark:text-slate-400 mt-0.5">Open – Close • Listing</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            id="drawerWatchBtn"
+            onclick="toggleWatchFromDrawer()"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors"
+          >
+            <svg id="drawerStarIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+            </svg>
+            <span id="drawerWatchLabel">Watch</span>
+          </button>
+
+          <button
+            onclick="closeDetailDrawer()"
+            aria-label="Close detail drawer"
+            class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-500 dark:text-slate-300 transition-colors"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="drawerBody" class="flex-1 overflow-y-auto p-5 sm:p-6 space-y-6"></div>
+    </aside>
+  </div>
+
+  <!-- 5. Endpoint Override Modal -->
+  <div id="deployModalBackdrop" class="fixed inset-0 z-50 hidden bg-slate-950/70 flex items-center justify-center p-4" onclick="closeDeployModal()">
+    <div
+      onclick="event.stopPropagation()"
+      class="w-full max-w-lg rounded-2xl bg-white dark:bg-[#0f1624] border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="deployModalTitle"
+    >
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3 bg-slate-50/70 dark:bg-slate-900/60">
+        <div>
+          <h2 id="deployModalTitle" class="text-base font-bold text-slate-900 dark:text-white">Backend API Endpoint Settings</h2>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Default connects to your Node/Express server at <code class="font-mono">/api/ipos</code>.</p>
+        </div>
+        <button onclick="closeDeployModal()" class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-500 hover:text-slate-800 dark:hover:text-white">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-5 space-y-4 text-xs">
+        <div class="space-y-2">
+          <label for="customEndpointInput" class="font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">API Endpoint URL</label>
+          <input
+            id="customEndpointInput"
+            type="text"
+            placeholder="/api/ipos"
+            class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 font-mono text-xs text-slate-900 dark:text-white"
+          />
+        </div>
+        <div class="flex items-center justify-end gap-2">
+          <button onclick="resetEndpointOverride()" class="px-3 py-2 rounded-xl font-semibold border border-slate-300 dark:border-slate-700">Reset (/api/ipos)</button>
+          <button onclick="saveEndpointOverride()" class="px-4 py-2 rounded-xl font-semibold bg-emerald-600 hover:bg-emerald-500 text-white">Save &amp; Sync</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBox" class="fixed bottom-5 right-5 z-[60] hidden pointer-events-none">
+    <div id="toastInner" class="px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-emerald-500 text-white dark:text-slate-950 text-xs font-semibold shadow-lg">Notification</div>
+  </div>
+
+  <script>
+    const KEYS = {
+      watchlist: 'ipo_pulse_india_watchlist_v1',
+      theme: 'ipo_pulse_india_theme_v1',
+      endpoint: 'ipo_pulse_india_endpoint_v1',
+    };
+
+    const DEMO_RAW_IPOS = [
+      {
+        id: 'demo-1',
+        name: 'Aetheris Mobility Systems Ltd.',
+        symbol: 'AETHERMOB',
+        slug: 'aetheris-mobility-systems-ipo',
+        type: 'EQ',
+        source: 'nse',
+        status: 'open',
+        startDate: '2026-12-15',
+        endDate: '2026-12-17',
+        listingDate: '2026-12-22',
+        priceRange: '410-432',
+        listingGain: null,
+        minQty: 34,
+        minAmount: 14688,
+        issueSize: '1850cr',
+        about: 'Builds connected telematics modules, battery management electronics, and fleet diagnostics software for Indian passenger and commercial vehicles.',
+        strengths: ['Strong order book from leading domestic OEMs.', 'Healthy EBITDA expansion and net-cash balance sheet.'],
+        risks: ['Automotive production cycles and component lead times.', 'High valuation multiple relative to legacy peers.'],
+        schedule: [
+          { event: 'IPO Open Date', date: '2026-12-15' },
+          { event: 'IPO Close Date', date: '2026-12-17' },
+          { event: 'Allotment Finalization', date: '2026-12-18' },
+          { event: 'Listing Date', date: '2026-12-22' },
+        ],
+        subscription: { noOfSharesOffered: 24500000, noOfsharesBid: 357700000, timesSubscribed: 14.6 },
+        gmp: { min: 82, max: 112, mean: 96, median: 95, mode: 96 },
+      },
+      {
+        id: 'demo-2',
+        name: 'VayuGrid Clean Energy Corp.',
+        symbol: 'VAYUGRID',
+        slug: 'vayugrid-clean-energy-ipo',
+        type: 'EQ',
+        source: 'nse',
+        status: 'upcoming',
+        startDate: '2026-12-21',
+        endDate: '2026-12-23',
+        listingDate: '2026-12-29',
+        priceRange: '560-590',
+        listingGain: null,
+        minQty: 25,
+        minAmount: 14750,
+        issueSize: '3100cr',
+        about: 'Develops utility-scale solar + battery storage assets across industrial corridors.',
+        strengths: ['Long-term visibility backed by 20–25 year PPAs.'],
+        risks: ['Capital-intensive project execution timelines.'],
+        schedule: [
+          { event: 'IPO Open Date', date: '2026-12-21' },
+          { event: 'IPO Close Date', date: '2026-12-23' },
+          { event: 'Listing Date', date: '2026-12-29' },
+        ],
+        subscription: null,
+        gmp: { min: 90, max: 130, mean: 110, median: 108, mode: 110 },
+      },
+    ];
+
+    const state = {
+      ipos: [],
+      mode: 'demo',
+      statusMessage: '',
+      lastSyncedAt: null,
+      search: '',
+      status: 'ALL',
+      segment: 'ALL',
+      source: 'ALL',
+      sort: 'default',
+      viewMode: window.matchMedia('(max-width: 767px)').matches ? 'card' : 'table',
+      watchlistOnly: false,
+      watchlist: loadJson(KEYS.watchlist, ['demo-1']),
+      customEndpoint: loadString(KEYS.endpoint, ''),
+      selectedId: null,
+      calcLots: 1,
+      calcIncludeGmp: true,
+    };
+
+    function loadJson(key, fallback) {
+      try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; } catch { return fallback; }
+    }
+    function saveJson(key, val) {
+      try { localStorage.setItem(key, JSON.stringify(val)); } catch {}
+    }
+    function loadString(key, fallback) {
+      try { return localStorage.getItem(key) || fallback; } catch { return fallback; }
+    }
+    function saveString(key, val) {
+      try { localStorage.setItem(key, val); } catch {}
+    }
+
+    (function initTheme() {
+      const saved = loadString(KEYS.theme, 'dark');
+      document.documentElement.classList.toggle('dark', saved !== 'light');
+    })();
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      saveString(KEYS.theme, isDark ? 'dark' : 'light');
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('toastBox');
+      const inner = document.getElementById('toastInner');
+      if (!box || !inner) return;
+      inner.textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => box.classList.add('hidden'), 2400);
+    }
+
+    function parseNumber(val, fallback = 0) {
+      if (typeof val === 'number' && Number.isFinite(val)) return val;
+      if (typeof val === 'string') {
+        const cleaned = val.replace(/[^0-9.-]+/g, '');
+        const n = parseFloat(cleaned);
+        return Number.isFinite(n) ? n : fallback;
+      }
+      return fallback;
+    }
+
+    function extractUpperPrice(priceRangeStr, minAmount, minQty) {
+      if (typeof priceRangeStr === 'string' && priceRangeStr.trim()) {
+        const matches = priceRangeStr.match(/[\d,]+(?:\.\d+)?/g);
+        if (matches && matches.length > 0) {
+          const lastNum = parseFloat(matches[matches.length - 1].replace(/,/g, ''));
+          if (Number.isFinite(lastNum) && lastNum > 0) return lastNum;
+        }
+      }
+      return minQty > 0 && minAmount > 0 ? minAmount / minQty : 0;
+    }
+
+    function parseIssueSizeToCr(val) {
+      if (typeof val === 'number' && Number.isFinite(val)) return val;
+      if (typeof val === 'string' && val.trim()) {
+        const num = parseNumber(val, 0);
+        return val.toLowerCase().includes('lakh') ? num / 100 : num;
+      }
+      return 0;
+    }
+
+    function normalizeStatus(raw) {
+      const s = String(raw || '').trim().toLowerCase();
+      if (s.startsWith('open') || s === 'active') return 'open';
+      if (s.startsWith('upcom') || s.includes('forthcoming')) return 'upcoming';
+      if (s.startsWith('clos')) return 'closed';
+      if (s.startsWith('list')) return 'listed';
+      if (s.startsWith('announc')) return 'announced';
+      return s || 'upcoming';
+    }
+
+    function normalizeSegment(rawType) {
+      const t = String(rawType || '').trim().toUpperCase();
+      if (t.includes('SME')) return 'SME';
+      if (t.includes('DEBT') || t.includes('NCD')) return 'DEBT';
+      return 'EQ';
+    }
+
+    function normalizeIpoItem(raw, idx = 0) {
+      const id = String(raw?.id ?? raw?.slug ?? raw?.symbol ?? `ipo-${idx}`);
+      const name = String(raw?.name ?? raw?.companyName ?? 'Unnamed IPO').trim();
+      const symbol = String(raw?.symbol ?? 'IPO').trim().toUpperCase();
+      const slug = String(raw?.slug ?? id).trim();
+      const type = normalizeSegment(raw?.type);
+      const source = String(raw?.source ?? '').trim().toLowerCase();
+      const status = normalizeStatus(raw?.status);
+      const startDate = String(raw?.startDate ?? 'TBA');
+      const endDate = String(raw?.endDate ?? 'TBA');
+      const listingDate = String(raw?.listingDate ?? 'TBA');
+      const priceRange = String(raw?.priceRange ?? 'TBA').trim();
+      const minQty = Math.max(0, Math.round(parseNumber(raw?.minQty ?? raw?.lotSize, 0)));
+      const rawMinAmt = parseNumber(raw?.minAmount, 0);
+      const upperPrice = extractUpperPrice(priceRange, rawMinAmt, minQty);
+      const minAmount = rawMinAmt > 0 ? rawMinAmt : Math.round(upperPrice * minQty);
+      const issueSizeLabel = String(raw?.issueSize ?? 'TBA').trim() || 'TBA';
+      const issueSizeCr = parseIssueSizeToCr(raw?.issueSize);
+      const listingGain = raw?.listingGain == null ? null : parseNumber(raw.listingGain, null);
+
+      const subObj = raw?.subscription || {};
+      const agg = raw?.gmp?.aggregations || raw?.gmp || {};
+      const gmpMean = parseNumber(agg.mean ?? agg.gmp, 0);
+
+      const schedule = Array.isArray(raw?.schedule) && raw.schedule.length > 0
+        ? raw.schedule
+        : [
+            { event: 'IPO Open Date', date: startDate },
+            { event: 'IPO Close Date', date: endDate },
+            { event: 'Listing Date', date: listingDate },
+          ];
+
+      return {
+        id, name, symbol, slug, type,
+        typeLabel: type === 'SME' ? 'SME' : type === 'DEBT' ? 'Debt' : 'Mainboard',
+        source, status, startDate, endDate, listingDate,
+        priceRange, upperPrice, listingGain, minQty, minAmount,
+        issueSizeLabel, issueSizeCr,
+        logo: String(raw?.logo ?? ''),
+        about: String(raw?.about ?? 'Company details available in offer document.'),
+        strengths: Array.isArray(raw?.strengths) ? raw.strengths : [],
+        risks: Array.isArray(raw?.risks) ? raw.risks : [],
+        mediaCoverageLinks: Array.isArray(raw?.mediaCoverageLinks) ? raw.mediaCoverageLinks : [],
+        schedule,
+        subscription: {
+          timesSubscribed: parseNumber(subObj.timesSubscribed, 0),
+          noOfSharesOffered: Math.round(parseNumber(subObj.noOfSharesOffered, 0)),
+          noOfsharesBid: Math.round(parseNumber(subObj.noOfsharesBid, 0)),
+          updatedAt: String(subObj.updatedAt ?? ''),
+        },
+        gmp: {
+          min: parseNumber(agg.min, gmpMean),
+          max: parseNumber(agg.max, gmpMean),
+          mean: gmpMean,
+          median: parseNumber(agg.median, gmpMean),
+          mode: parseNumber(agg.mode, gmpMean),
+          rumor: Boolean(raw?.gmpRumor?.rumor || String(raw?.id ?? '').startsWith('demo-') || (gmpMean !== 0)),
+          source: String(raw?.gmpRumor?.source ?? (String(raw?.id ?? '').startsWith('demo-') ? 'Demo rumor feed' : 'External market source')),
+          sourceUrl: String(raw?.gmpRumor?.sourceUrl ?? raw?.gmpRumorUrl ?? ''),
+          updatedAt: String(raw?.gmpRumor?.updatedAt ?? raw?.gmp?.updatedAt ?? ''),
+        },
+        nseInfoUrl: String(raw?.nseInfoUrl ?? ''),
+        prospectusUrl: String(raw?.prospectusUrl ?? ''),
+        infoUrl: String(raw?.infoUrl ?? ''),
+      };
+    }
+
+    function getActiveEndpoint() {
+      return (state.customEndpoint || '').trim() || '/api/ipos';
+    }
+
+    async function fetchIpos(isManual = false) {
+      const endpoint = getActiveEndpoint();
+      const skeleton = document.getElementById('loadingSkeleton');
+      const refreshIcon = document.getElementById('refreshIcon');
+      if (skeleton) skeleton.classList.remove('hidden');
+      if (refreshIcon) refreshIcon.classList.add('animate-spin');
+
+      try {
+        const res = await fetch(endpoint, { headers: { Accept: 'application/json' } });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const json = await res.json();
+        const rawList = Array.isArray(json) ? json : Array.isArray(json?.data) ? json.data : [];
+        if (rawList.length === 0) throw new Error('Empty IPO cache');
+
+        state.ipos = rawList.map((item, idx) => normalizeIpoItem(item, idx));
+        state.mode = 'live';
+        state.lastSyncedAt = json?.meta?.lastSyncedAt ? new Date(json.meta.lastSyncedAt) : new Date();
+        state.statusMessage = `Connected to cached backend (${endpoint}) • ${state.ipos.length} IPOs loaded.`;
+        if (isManual) showToast('IPO data refreshed from backend');
+      } catch (err) {
+        state.ipos = DEMO_RAW_IPOS.map((item, idx) => normalizeIpoItem(item, idx));
+        state.mode = 'demo';
+        state.lastSyncedAt = new Date();
+        state.statusMessage = `Backend (${endpoint}) offline or empty — showing Sample / Demo Data. Run "npm start" to load live NSE data.`;
+        if (isManual) showToast('Showing Sample / Demo Data');
+      } finally {
+        if (skeleton) skeleton.classList.add('hidden');
+        if (refreshIcon) refreshIcon.classList.remove('animate-spin');
+        updateBannerAndSyncInfo();
+        renderAll();
+      }
+    }
+
+    function updateBannerAndSyncInfo() {
+      const banner = document.getElementById('feedStatusBanner');
+      const badge = document.getElementById('feedModeBadge');
+      const dot = document.getElementById('feedModeDot');
+      const label = document.getElementById('feedModeLabel');
+      const detail = document.getElementById('feedStatusDetail');
+      document.getElementById('endpointDisplay').textContent = `Endpoint: ${getActiveEndpoint()}`;
+      if (state.lastSyncedAt) {
+        document.getElementById('lastSyncedDisplay').textContent = `Synced: ${state.lastSyncedAt.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' })}`;
+      }
+
+      if (state.mode === 'live') {
+        banner.className = 'border-b border-emerald-500/25 bg-emerald-500/10 text-emerald-950 dark:text-emerald-200';
+        badge.className = 'inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-mono font-bold bg-emerald-500/20 text-emerald-800 dark:text-emerald-300 border border-emerald-500/30';
+        dot.className = 'w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse';
+        label.textContent = 'LIVE BACKEND CACHE';
+      } else {
+        banner.className = 'border-b border-amber-500/25 bg-amber-500/10 text-amber-950 dark:text-amber-200';
+        badge.className = 'inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-mono font-bold bg-amber-500/20 text-amber-800 dark:text-amber-300 border border-amber-500/30';
+        dot.className = 'w-1.5 h-1.5 rounded-full bg-amber-500';
+        label.textContent = 'SAMPLE / DEMO DATA';
+      }
+      detail.textContent = state.statusMessage;
+    }
+
+    function getFilteredIpos() {
+      const q = state.search.trim().toLowerCase();
+      const list = state.ipos.filter((ipo) => {
+        if (state.watchlistOnly && !state.watchlist.includes(ipo.id)) return false;
+        if (state.status !== 'ALL' && ipo.status !== state.status.toLowerCase()) return false;
+        if (state.segment !== 'ALL' && ipo.type !== state.segment) return false;
+        if (state.source !== 'ALL' && ipo.source && ipo.source !== state.source) return false;
+        if (q && !`${ipo.name} ${ipo.symbol} ${ipo.slug}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      if (state.sort === 'subDesc') list.sort((a, b) => b.subscription.timesSubscribed - a.subscription.timesSubscribed);
+      else if (state.sort === 'gmpDesc') list.sort((a, b) => b.gmp.mean - a.gmp.mean);
+      else if (state.sort === 'issueDesc') list.sort((a, b) => b.issueSizeCr - a.issueSizeCr);
+      else if (state.sort === 'minAmtAsc') list.sort((a, b) => a.minAmount - b.minAmount);
+      return list;
+    }
+
+    function renderKpis() {
+      const openCount = state.ipos.filter((i) => i.status === 'open').length;
+      const upcomingCount = state.ipos.filter((i) => i.status === 'upcoming').length;
+      let peakSub = 0, peakTicker = 'No subscription data yet';
+      const gains = [];
+
+      state.ipos.forEach((ipo) => {
+        if (ipo.subscription.timesSubscribed > peakSub) {
+          peakSub = ipo.subscription.timesSubscribed;
+          peakTicker = `Highest: ${ipo.symbol}`;
+        }
+        if (ipo.listingGain !== null) gains.push(ipo.listingGain);
+        else if (ipo.upperPrice > 0 && ipo.gmp.mean > 0) gains.push((ipo.gmp.mean / ipo.upperPrice) * 100);
+      });
+
+      const avgGain = gains.length ? gains.reduce((a, b) => a + b, 0) / gains.length : 0;
+      document.getElementById('kpiOpenCount').textContent = openCount;
+      document.getElementById('kpiUpcomingCount').textContent = upcomingCount;
+      document.getElementById('kpiHighSub').textContent = `${peakSub.toFixed(1)}x`;
+      document.getElementById('kpiHighSubTicker').textContent = peakTicker;
+      document.getElementById('kpiAvgGain').textContent = `${avgGain >= 0 ? '+' : ''}${avgGain.toFixed(1)}%`;
+      document.getElementById('watchlistCountBadge').textContent = state.watchlist.length;
+    }
+
+    function formatInr(amount) {
+      return amount && amount > 0 ? '₹' + Math.round(amount).toLocaleString('en-IN') : '—';
+    }
+
+    function getStatusBadge(status) {
+      const s = normalizeStatus(status);
+      const map = {
+        open: 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border-emerald-500/30',
+        upcoming: 'bg-sky-500/15 text-sky-700 dark:text-sky-400 border-sky-500/30',
+        closed: 'bg-amber-500/15 text-amber-700 dark:text-amber-400 border-amber-500/30',
+        listed: 'bg-violet-500/15 text-violet-700 dark:text-violet-400 border-violet-500/30',
+        announced: 'bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-300/70 dark:border-slate-700',
+      };
+      return `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold border ${map[s] || map.announced}">${escapeHtml(s.toUpperCase())}</span>`;
+    }
+
+    function getWatchStarHtml(id, size = 'w-4 h-4') {
+      const active = state.watchlist.includes(id);
+      return `<button type="button" onclick="event.stopPropagation(); toggleWatchlist('${escapeAttr(id)}')" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 ${active ? 'text-amber-400' : 'text-slate-400 hover:text-amber-400'}">
+        <svg class="${size}" fill="${active ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+      </button>`;
+    }
+
+    function renderAll() {
+      renderKpis();
+      const filtered = getFilteredIpos();
+      document.getElementById('resultsSummary').textContent = `Showing ${filtered.length} of ${state.ipos.length} Indian IPOs`;
+      const tableWrap = document.getElementById('tableViewContainer');
+      const cardWrap = document.getElementById('cardViewContainer');
+      const emptyBox = document.getElementById('emptyStateBox');
+
+      if (!filtered.length) {
+        tableWrap.classList.add('hidden');
+        cardWrap.classList.add('hidden');
+        emptyBox.classList.remove('hidden');
+        return;
+      }
+      emptyBox.classList.add('hidden');
+
+      if (state.viewMode === 'table') {
+        tableWrap.classList.remove('hidden');
+        cardWrap.classList.add('hidden');
+        renderTable(filtered);
+      } else {
+        tableWrap.classList.add('hidden');
+        cardWrap.classList.remove('hidden');
+        cardWrap.classList.add('grid');
+        renderCards(filtered);
+      }
+    }
+
+    function renderTable(list) {
+      document.getElementById('ipoTableBody').innerHTML = list.map((ipo) => {
+        const gmpMetrics = getGmpMetrics(ipo);
+        const gmpStr = gmpMetrics.gmp !== 0 ? `+₹${gmpMetrics.gmp}` : '—';
+        const profitStr = gmpMetrics.gmp !== 0
+          ? `<span class="text-emerald-500">+${gmpMetrics.profitPercent.toFixed(2)}%</span><br><span class="text-slate-500 dark:text-slate-400">≈ ${formatInr(gmpMetrics.profitPerLot)}</span>`
+          : '—';
+        return `<tr onclick="openDetailDrawer('${escapeAttr(ipo.id)}')" class="cursor-pointer hover:bg-slate-50 dark:hover:bg-[#162033] transition-colors">
+          <td class="py-3.5 pl-4 pr-2 text-center" onclick="event.stopPropagation()">${getWatchStarHtml(ipo.id)}</td>
+          <td class="py-3.5 px-3"><div class="font-semibold text-slate-900 dark:text-white">${escapeHtml(ipo.name)}</div><div class="font-mono text-xs text-slate-500">${escapeHtml(ipo.symbol)}</div></td>
+          <td class="py-3.5 px-3"><span class="font-mono text-xs font-semibold px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800">${escapeHtml(ipo.typeLabel)}</span></td>
+          <td class="py-3.5 px-3">${getStatusBadge(ipo.status)}</td>
+          <td class="py-3.5 px-3 text-right font-mono text-xs">${escapeHtml(ipo.priceRange)}</td>
+          <td class="py-3.5 px-3 text-right font-mono text-xs">${formatInr(ipo.minAmount)}</td>
+          <td class="py-3.5 px-3 text-right font-mono text-xs">${escapeHtml(ipo.issueSizeLabel)}</td>
+          <td class="py-3.5 px-3 font-mono text-xs">${escapeHtml(ipo.startDate)} – ${escapeHtml(ipo.endDate)}</td>
+          <td class="py-3.5 px-3 font-mono text-xs">${escapeHtml(ipo.listingDate)}</td>
+          <td class="py-3.5 px-3 text-right font-mono text-xs font-bold">${ipo.subscription.timesSubscribed > 0 ? ipo.subscription.timesSubscribed.toFixed(2) + 'x' : '—'}</td>
+          <td class="py-3.5 px-3 text-right font-mono text-xs">${gmpStr}</td>
+          <td class="py-3.5 pl-3 pr-4 text-right font-mono text-xs font-bold ${gmpMetrics.gmp > 0 ? 'text-emerald-500' : 'text-slate-400'}">${profitStr}</td>
+        </tr>`;
+      }).join('');
+    }
+
+    function renderCards(list) {
+      document.getElementById('cardViewContainer').innerHTML = list.map((ipo) => {
+        const gmpMetrics = getGmpMetrics(ipo);
+        const gmpLabel = gmpMetrics.gmp !== 0 ? `+₹${gmpMetrics.gmp}` : 'Not reported';
+        const profitLabel = gmpMetrics.gmp !== 0
+          ? `+${gmpMetrics.profitPercent.toFixed(2)}% · ≈ ${formatInr(gmpMetrics.profitPerLot)}`
+          : 'Profit not reported';
+        const rumorBadge = ipo.gmp.rumor
+          ? `<span class="text-[10px] font-semibold text-amber-700 dark:text-amber-300">Rumor · ${escapeHtml(ipo.gmp.source || 'Market source')}</span>`
+          : '<span class="text-[10px] text-slate-400">GMP not verified</span>';
+        return `<article onclick="openDetailDrawer('${escapeAttr(ipo.id)}')" class="cursor-pointer active:scale-[0.99] transition rounded-2xl bg-white dark:bg-[#111827] border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 space-y-3">
+          <div class="flex items-center justify-between gap-2">${getStatusBadge(ipo.status)}${getWatchStarHtml(ipo.id)}</div>
+          <div><h3 class="font-bold text-slate-900 dark:text-white truncate">${escapeHtml(ipo.name)}</h3><p class="text-[11px] font-mono text-slate-500 mt-0.5">${escapeHtml(ipo.symbol)} • ${escapeHtml(ipo.typeLabel)}</p><p class="text-xs text-slate-500 mt-2 line-clamp-2">${escapeHtml(ipo.about)}</p></div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs font-mono bg-slate-50 dark:bg-slate-900/70 p-3 rounded-xl">
+            <div><span class="text-slate-400 block text-[10px]">Price</span><span class="truncate block">${escapeHtml(ipo.priceRange)}</span></div>
+            <div><span class="text-slate-400 block text-[10px]">Sub</span>${ipo.subscription.timesSubscribed > 0 ? ipo.subscription.timesSubscribed.toFixed(2) + 'x' : '—'}</div>
+            <div><span class="text-slate-400 block text-[10px]">GMP</span><span class="${gmpMetrics.gmp > 0 ? 'text-emerald-500' : 'text-slate-500'}">${gmpLabel}</span></div>
+            <div><span class="text-slate-400 block text-[10px]">Est. Profit</span><span class="${gmpMetrics.gmp > 0 ? 'text-emerald-500' : 'text-slate-500'}">${profitLabel}</span></div>
+          </div>
+          <div class="flex items-center justify-between gap-2 border-t border-slate-100 dark:border-slate-800 pt-2">${rumorBadge}<span class="text-[10px] text-slate-400">Tap for details</span></div>
+        </article>`;
+      }).join('');
+    }
+
+    function handleFilterChange() {
+      state.search = document.getElementById('searchInput').value;
+      document.getElementById('clearSearchBtn').classList.toggle('hidden', !state.search);
+      state.segment = document.getElementById('segmentSelect').value;
+      state.source = document.getElementById('sourceSelect').value;
+      state.sort = document.getElementById('sortSelect').value;
+      renderAll();
+    }
+
+    function clearSearch() {
+      document.getElementById('searchInput').value = '';
+      state.search = '';
+      document.getElementById('clearSearchBtn').classList.add('hidden');
+      renderAll();
+    }
+
+    function setStatusFilter(status) {
+      state.status = status;
+      document.querySelectorAll('.status-pill').forEach((btn) => {
+        const active = btn.getAttribute('data-status') === status;
+        btn.className = active
+          ? 'status-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 dark:bg-emerald-500 text-white dark:text-slate-950'
+          : 'status-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+      });
+      renderAll();
+    }
+
+    function setViewMode(mode) {
+      state.viewMode = mode;
+      const tableBtn = document.getElementById('viewTableBtn');
+      const cardBtn = document.getElementById('viewCardBtn');
+      const active = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm';
+      const inactive = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white';
+      if (tableBtn) tableBtn.className = mode === 'table' ? active : inactive;
+      if (cardBtn) cardBtn.className = mode === 'card' ? active : inactive;
+      renderAll();
+    }
+
+    function toggleWatchlist(id) {
+      const idx = state.watchlist.indexOf(id);
+      if (idx >= 0) state.watchlist.splice(idx, 1);
+      else state.watchlist.push(id);
+      saveJson(KEYS.watchlist, state.watchlist);
+      renderAll();
+    }
+
+    function toggleWatchFromDrawer() {
+      if (state.selectedId) toggleWatchlist(state.selectedId);
+    }
+
+    function toggleWatchlistOnly() {
+      state.watchlistOnly = !state.watchlistOnly;
+      renderAll();
+    }
+
+    function resetFilters() {
+      state.search = '';
+      state.status = 'ALL';
+      state.segment = 'ALL';
+      state.source = 'ALL';
+      state.sort = 'default';
+      state.watchlistOnly = false;
+      document.getElementById('searchInput').value = '';
+      document.getElementById('segmentSelect').value = 'ALL';
+      document.getElementById('sourceSelect').value = 'ALL';
+      document.getElementById('sortSelect').value = 'default';
+      setStatusFilter('ALL');
+    }
+
+    function openDetailDrawer(id) {
+      const ipo = state.ipos.find((i) => i.id === id);
+      if (!ipo) return;
+      state.selectedId = id;
+      state.calcLots = 1;
+      renderDrawer(ipo);
+      document.getElementById('detailDrawerBackdrop').classList.remove('hidden');
+    }
+
+    function closeDetailDrawer() {
+      state.selectedId = null;
+      document.getElementById('detailDrawerBackdrop').classList.add('hidden');
+    }
+
+    function renderDrawer(ipo) {
+      document.getElementById('drawerSymbolBadge').textContent = ipo.symbol;
+      document.getElementById('drawerTypeBadge').textContent = ipo.typeLabel;
+      document.getElementById('drawerStatusSlot').innerHTML = getStatusBadge(ipo.status);
+      document.getElementById('drawerCompanyTitle').textContent = ipo.name;
+      document.getElementById('drawerDatesSubline').textContent = `${ipo.startDate} – ${ipo.endDate} • Listing: ${ipo.listingDate}`;
+
+      const scheduleHtml = (ipo.schedule || []).map((s) => `<div class="flex justify-between text-xs py-1 border-b border-slate-100 dark:border-slate-800"><span>${escapeHtml(s.event)}</span><span class="font-mono">${escapeHtml(s.date)}</span></div>`).join('');
+      const strengthsHtml = (ipo.strengths || []).map((s) => `<li>+ ${escapeHtml(s)}</li>`).join('') || '<li>No strengths listed</li>';
+      const risksHtml = (ipo.risks || []).map((r) => `<li>– ${escapeHtml(r)}</li>`).join('') || '<li>No risks listed</li>';
+      const gmpMetrics = getGmpMetrics(ipo);
+
+      document.getElementById('drawerBody').innerHTML = `
+        <div class="space-y-2"><h3 class="text-xs font-bold uppercase text-slate-400">Company Overview</h3><p class="text-sm text-slate-700 dark:text-slate-300">${escapeHtml(ipo.about)}</p></div>
+        <div class="grid grid-cols-2 gap-3 text-xs font-mono">
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900">Price Band: <strong>${escapeHtml(ipo.priceRange)}</strong></div>
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900">Min Investment: <strong>${formatInr(ipo.minAmount)}</strong></div>
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900">Issue Size: <strong>${escapeHtml(ipo.issueSizeLabel)}</strong></div>
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900">Subscription: <strong>${ipo.subscription.timesSubscribed.toFixed(2)}x</strong></div>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 space-y-2"><h4 class="text-xs font-bold uppercase text-slate-400">Schedule</h4>${scheduleHtml}</div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+          <div class="p-4 rounded-xl bg-emerald-500/5 border border-emerald-500/20"><strong class="text-emerald-500 block mb-1">Strengths</strong><ul class="space-y-1">${strengthsHtml}</ul></div>
+          <div class="p-4 rounded-xl bg-rose-500/5 border border-rose-500/20"><strong class="text-rose-500 block mb-1">Risks</strong><ul class="space-y-1">${risksHtml}</ul></div>
+        </div>
+        <div class="p-4 rounded-xl border border-amber-500/25 bg-amber-500/5 space-y-2">
+          <div class="flex items-center justify-between gap-3">
+            <h4 class="text-xs font-bold uppercase text-amber-700 dark:text-amber-300">GMP / Grey Market Rumor</h4>
+            <span class="text-[10px] px-2 py-0.5 rounded-full border border-amber-500/30 text-amber-700 dark:text-amber-300">UNVERIFIED</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 text-xs font-mono">
+            <div class="p-2 rounded-lg bg-white/70 dark:bg-slate-950/30"><span class="block text-slate-400">Mean GMP</span><strong>${gmpMetrics.gmp ? `₹${gmpMetrics.gmp}` : 'Not reported'}</strong></div>
+            <div class="p-2 rounded-lg bg-white/70 dark:bg-slate-950/30"><span class="block text-slate-400">Profit %</span><strong class="text-emerald-600 dark:text-emerald-400">${gmpMetrics.gmp ? `+${gmpMetrics.profitPercent.toFixed(2)}%` : '—'}</strong></div>
+            <div class="p-2 rounded-lg bg-white/70 dark:bg-slate-950/30"><span class="block text-slate-400">Profit / Share</span><strong>${gmpMetrics.gmp ? `₹${gmpMetrics.profitPerShare}` : '—'}</strong></div>
+            <div class="p-2 rounded-lg bg-white/70 dark:bg-slate-950/30"><span class="block text-slate-400">Lot Profit</span><strong class="text-emerald-600 dark:text-emerald-400">${gmpMetrics.profitPerLot ? formatInr(gmpMetrics.profitPerLot) : '—'}</strong></div>
+            <div class="p-2 rounded-lg bg-white/70 dark:bg-slate-950/30"><span class="block text-slate-400">Median</span><strong>${ipo.gmp.median ? `₹${ipo.gmp.median}` : '—'}</strong></div>
+            <div class="p-2 rounded-lg bg-white/70 dark:bg-slate-950/30"><span class="block text-slate-400">Est. Listing</span><strong>${gmpMetrics.upperPrice ? `₹${Math.round(gmpMetrics.upperPrice + gmpMetrics.gmp)}` : '—'}</strong></div>
+          </div>
+          <p class="text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">GMP is an unofficial market rumor and may change rapidly. It is not guaranteed by NSE/BSE or SEBI and should not be treated as investment advice.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-700 space-y-2">
+          <div class="flex items-center justify-between">
+            <h4 class="text-xs font-bold uppercase text-slate-700 dark:text-slate-300">Estimated GMP Gain</h4>
+          </div>
+          <div class="text-emerald-600 dark:text-emerald-400 font-mono text-lg">
+            <span id="gmpGainPercent">${gmpMetrics.profitPercent > 0 ? `+${gmpMetrics.profitPercent.toFixed(2)}%` : '—'}</span>
+            <span class="text-sm">≈ <span id="gmpProfitPerLot">${formatInr(gmpMetrics.profitPerLot)}</span> per lot</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function openDeployModal() {
+      document.getElementById('customEndpointInput').value = state.customEndpoint;
+      document.getElementById('deployModalBackdrop').classList.remove('hidden');
+    }
+    function closeDeployModal() {
+      document.getElementById('deployModalBackdrop').classList.add('hidden');
+    }
+    function saveEndpointOverride() {
+      state.customEndpoint = document.getElementById('customEndpointInput').value.trim();
+      saveString(KEYS.endpoint, state.customEndpoint);
+      closeDeployModal();
+      fetchIpos(true);
+    }
+    function resetEndpointOverride() {
+      state.customEndpoint = '';
+      saveString(KEYS.endpoint, '');
+      closeDeployModal();
+      fetchIpos(true);
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+    function escapeAttr(str) { return escapeHtml(str); }
+
+    function getGmpMetrics(ipo) {
+      const gmp = Math.max(0, parseNumber(ipo.gmp?.mean, 0));
+      const upperPrice = parseNumber(ipo.upperPrice, 0);
+      const lotQty = Math.max(0, parseNumber(ipo.minQty, 0));
+      const profitPerShare = gmp;
+      const profitPerLot = lotQty > 0 ? profitPerShare * lotQty : 0;
+      const profitPercent = upperPrice > 0 ? (profitPerShare / upperPrice) * 100 : 0;
+      return { gmp, upperPrice, lotQty, profitPerShare, profitPerLot, profitPercent };
+    }
+
+    const welcomeSplash = document.getElementById('welcomeSplash');
+    if (welcomeSplash) {
+      setTimeout(() => {
+        welcomeSplash.classList.add('opacity-0', 'pointer-events-none');
+        setTimeout(() => welcomeSplash.remove(), 500);
+      }, 2000);
+    }
+
+    fetchIpos(false);
+    setViewMode(state.viewMode);
+  </script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "indian-ipo-tracker-backend",
+  "version": "1.0.0",
+  "description": "Cron-backed Indian IPO tracker API with NSE session fetcher, cache store, and one-time AI explainer",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "node-cron": "^3.0.3"
+  }
+}
