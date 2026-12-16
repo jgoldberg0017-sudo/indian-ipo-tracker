@@ -16,6 +16,8 @@ try {
 }
 
 const app = express();
+app.use("/app-icon-512.png", (req, res) => res.sendFile(path.resolve("./app-icon-512.png")));
+app.use("/app-icon-pro-512.png", (req, res) => res.sendFile(path.resolve("./app-icon-pro-512.png")));
 app.use((req, res, next) => {
   res.header("Access-Control-Allow-Origin", "*");
   next();
