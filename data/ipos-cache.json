@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-16T08:55:16.293Z",
+  "lastSyncedAt": "2026-12-16T12:51:42.334Z",
   "lastError": null,
   "ipos": [
     {
@@ -19,10 +19,16 @@
       "issueSize": "3445200",
       "about": "Alps Digital Devices Limited (ADD) ek SME IPO hai jiska price band Rs.112 to Rs.118 aur issue size 3445200 hai.",
       "subscription": {
-        "timesSubscribed": 1.42,
+        "timesSubscribed": 1.46,
         "noOfSharesOffered": 3445200,
-        "noOfsharesBid": 4909200,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "noOfsharesBid": 5030400,
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=ADD&series=SME",
       "strengths": [
@@ -51,15 +57,29 @@
         "max": 0,
         "median": 0,
         "mode": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "gmpRumor": {
         "rumor": true,
         "mean": 0,
         "source": "InvestorGain",
         "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-        "updatedAt": "2026-12-16T08:55:16.292Z"
-      }
+        "updatedAt": "2026-12-16T12:51:42.334Z"
+      },
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "15-Dec-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "17-Dec-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "TBA"
+        }
+      ]
     },
     {
       "id": "nse-DASRA",
@@ -78,10 +98,16 @@
       "issueSize": "3750000",
       "about": "Dasra Healthcare Limited (DASRA) ek SME IPO hai jiska price band Rs.184 to Rs.194 aur issue size 3750000 hai.",
       "subscription": {
-        "timesSubscribed": 0.42,
+        "timesSubscribed": 0.46,
         "noOfSharesOffered": 3750000,
-        "noOfsharesBid": 1559400,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "noOfsharesBid": 1714200,
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=DASRA&series=SME",
       "strengths": [
@@ -110,15 +136,29 @@
         "max": 25,
         "median": 25,
         "mode": 25,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "gmpRumor": {
         "rumor": true,
         "mean": 25,
         "source": "InvestorGain",
         "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-        "updatedAt": "2026-12-16T08:55:16.292Z"
-      }
+        "updatedAt": "2026-12-16T12:51:42.334Z"
+      },
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "15-Dec-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "17-Dec-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "TBA"
+        }
+      ]
     },
     {
       "id": "nse-SILLVERTON",
@@ -137,10 +177,16 @@
       "issueSize": "42367648",
       "about": "Sillverton Industries Limited (SILLVERTON) ek Mainboard IPO hai jiska price band Rs.68 to Rs.72 aur issue size 42367648 hai.",
       "subscription": {
-        "timesSubscribed": 0.6011568071940174,
+        "timesSubscribed": 0.9009889810262774,
         "noOfSharesOffered": 42367648,
-        "noOfsharesBid": 25469600,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "noOfsharesBid": 38172784,
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SILLVERTON&series=EQ",
       "strengths": [
@@ -169,15 +215,29 @@
         "max": 9,
         "median": 9,
         "mode": 9,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "gmpRumor": {
         "rumor": true,
         "mean": 9,
         "source": "InvestorGain",
         "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-        "updatedAt": "2026-12-16T08:55:16.292Z"
-      }
+        "updatedAt": "2026-12-16T12:51:42.334Z"
+      },
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "16-Dec-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "18-Dec-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "TBA"
+        }
+      ]
     },
     {
       "id": "nse-SVATANTRA",
@@ -196,10 +256,16 @@
       "issueSize": "142828578",
       "about": "Svatantra Microfin Limited (SVATANTRA) ek Mainboard IPO hai jiska price band Rs.104 to Rs.110 aur issue size 142828578 hai.",
       "subscription": {
-        "timesSubscribed": 0.03229925036430734,
+        "timesSubscribed": 0.12180705180723707,
         "noOfSharesOffered": 142828578,
-        "noOfsharesBid": 4613256,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "noOfsharesBid": 17397528,
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SVATANTRA&series=EQ",
       "strengths": [
@@ -228,15 +294,29 @@
         "max": 1.5,
         "median": 1.5,
         "mode": 1.5,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "gmpRumor": {
         "rumor": true,
         "mean": 1.5,
         "source": "InvestorGain",
         "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-        "updatedAt": "2026-12-16T08:55:16.292Z"
-      }
+        "updatedAt": "2026-12-16T12:51:42.334Z"
+      },
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "16-Dec-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "18-Dec-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "TBA"
+        }
+      ]
     },
     {
       "id": "nse-APPLCONTNR",
@@ -252,13 +332,19 @@
       "priceRange": "Rs.774 to Rs.819",
       "minQty": 0,
       "minAmount": 0,
-      "issueSize": "3745000",
+      "issueSize": "2621500",
       "about": "APPL Containers Limited (APPLCONTNR) ek Mainboard IPO hai jiska price band Rs.774 to Rs.819 aur issue size 3745000 hai.",
       "subscription": {
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=APPLCONTNR&series=EQUITY",
       "strengths": [
@@ -287,15 +373,29 @@
         "max": 26,
         "median": 26,
         "mode": 26,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "gmpRumor": {
         "rumor": true,
         "mean": 26,
         "source": "InvestorGain",
         "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-        "updatedAt": "2026-12-16T08:55:16.292Z"
-      }
+        "updatedAt": "2026-12-16T12:51:42.334Z"
+      },
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "17-Dec-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "21-Dec-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "TBA"
+        }
+      ]
     },
     {
       "id": "nse-CARLINDIA",
@@ -317,7 +417,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=CARLINDIA&series=EQUITY",
       "strengths": [
@@ -346,15 +452,29 @@
         "max": 97,
         "median": 97,
         "mode": 97,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "gmpRumor": {
         "rumor": true,
         "mean": 97,
         "source": "InvestorGain",
         "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-        "updatedAt": "2026-12-16T08:55:16.292Z"
-      }
+        "updatedAt": "2026-12-16T12:51:42.334Z"
+      },
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "17-Dec-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "21-Dec-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "TBA"
+        }
+      ]
     },
     {
       "id": "nse-HOTELPOLO",
@@ -376,7 +496,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=HOTELPOLO&series=EQUITY",
       "strengths": [
@@ -405,15 +531,29 @@
         "max": 0,
         "median": 0,
         "mode": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "gmpRumor": {
         "rumor": true,
         "mean": 0,
         "source": "InvestorGain",
         "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-        "updatedAt": "2026-12-16T08:55:16.292Z"
-      }
+        "updatedAt": "2026-12-16T12:51:42.334Z"
+      },
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "17-Dec-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "21-Dec-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "TBA"
+        }
+      ]
     },
     {
       "id": "nse-UJINPHARMA",
@@ -429,13 +569,19 @@
       "priceRange": "Rs.145 to Rs.153",
       "minQty": 0,
       "minAmount": 0,
-      "issueSize": "19151400",
+      "issueSize": "13405980",
       "about": "Ujin Pharma Limited (UJINPHARMA) ek Mainboard IPO hai jiska price band Rs.145 to Rs.153 aur issue size 19151400 hai.",
       "subscription": {
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=UJINPHARMA&series=EQUITY",
       "strengths": [
@@ -459,7 +605,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "17-Dec-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "21-Dec-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "TBA"
+        }
+      ]
     },
     {
       "id": "nse-NDRINVIT",
@@ -481,7 +641,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=NDRINVIT&series=INVIT",
       "strengths": [
@@ -505,7 +671,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "18-Dec-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "22-Dec-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "TBA"
+        }
+      ]
     },
     {
       "id": "nse-PRISMOYO",
@@ -527,7 +707,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=PRISMOYO&series=EQUITY",
       "strengths": [
@@ -551,7 +737,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "11-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "15-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "-"
+        }
+      ]
     },
     {
       "id": "nse-ATOMBERG",
@@ -573,7 +773,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=ATOMBERG&series=EQUITY",
       "strengths": [
@@ -597,7 +803,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "11-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "15-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "-"
+        }
+      ]
     },
     {
       "id": "nse-FIBE",
@@ -619,7 +839,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=FIBE&series=EQUITY",
       "strengths": [
@@ -643,7 +869,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "10-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "14-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "-"
+        }
+      ]
     },
     {
       "id": "nse-LALBABA",
@@ -665,7 +905,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=LALBABA&series=EQUITY",
       "strengths": [
@@ -689,53 +935,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
-    },
-    {
-      "id": "nse-INCRDFIN",
-      "symbol": "INCRDFIN",
-      "name": "InCred Holdings Limited",
-      "slug": "incrdfin-ipo",
-      "type": "EQ",
-      "source": "nse",
-      "status": "listed",
-      "startDate": "09-DEC-2026",
-      "endDate": "11-DEC-2026",
-      "listingDate": "16-DEC-2026",
-      "priceRange": "   130",
-      "minQty": 0,
-      "minAmount": 0,
-      "issueSize": "TBA",
-      "about": "InCred Holdings Limited (INCRDFIN) ek Mainboard IPO hai jiska price band    130 aur issue size TBA hai.",
-      "subscription": {
-        "timesSubscribed": 0,
-        "noOfSharesOffered": 0,
-        "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
-      },
-      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=INCRDFIN&series=EQUITY",
-      "strengths": [
-        "Established domestic market presence",
-        "Issue proceeds planned for growth & working capital"
-      ],
-      "risks": [
-        "Market & valuation sensitivity",
-        "Sector competition and execution risks"
-      ],
-      "aiSummary": {
-        "overviewHinglish": "InCred Holdings Limited (INCRDFIN) ek Mainboard IPO hai jiska price band    130 aur issue size TBA hai.",
-        "keyStrengths": [
-          "Established domestic market presence",
-          "Issue proceeds planned for growth & working capital"
-        ],
-        "keyRisks": [
-          "Market & valuation sensitivity",
-          "Sector competition and execution risks"
-        ],
-        "generatedBy": "rule-fallback"
-      },
-      "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "10-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "14-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "-"
+        }
+      ]
     },
     {
       "id": "nse-VERITASFIN",
@@ -757,7 +971,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=VERITASFIN&series=EQUITY",
       "strengths": [
@@ -781,7 +1001,87 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "09-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "11-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "16-DEC-2026"
+        }
+      ]
+    },
+    {
+      "id": "nse-INCRDFIN",
+      "symbol": "INCRDFIN",
+      "name": "InCred Holdings Limited",
+      "slug": "incrdfin-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "09-DEC-2026",
+      "endDate": "11-DEC-2026",
+      "listingDate": "16-DEC-2026",
+      "priceRange": "   130",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "InCred Holdings Limited (INCRDFIN) ek Mainboard IPO hai jiska price band    130 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=INCRDFIN&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "InCred Holdings Limited (INCRDFIN) ek Mainboard IPO hai jiska price band    130 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "09-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "11-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "16-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-9AEL29",
@@ -803,7 +1103,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=9AEL29&series=DEBT",
       "strengths": [
@@ -827,7 +1133,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "09-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "11-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "16-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-ACOL",
@@ -849,7 +1169,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=ACOL&series=SME",
       "strengths": [
@@ -873,7 +1199,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "09-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "11-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "16-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-MEHTAHITEC",
@@ -895,7 +1235,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=MEHTAHITEC&series=EQUITY",
       "strengths": [
@@ -919,7 +1265,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "08-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "10-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "15-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-MILEGEARS",
@@ -941,7 +1301,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=MILEGEARS&series=EQUITY",
       "strengths": [
@@ -965,7 +1331,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "08-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "10-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "15-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-GUJVICTORY",
@@ -987,7 +1367,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=GUJVICTORY&series=EQUITY",
       "strengths": [
@@ -1011,53 +1397,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
-    },
-    {
-      "id": "nse-SFABTECH",
-      "symbol": "SFABTECH",
-      "name": "Shreyas Fabtech Limited",
-      "slug": "sfabtech-ipo",
-      "type": "SME",
-      "source": "nse",
-      "status": "listed",
-      "startDate": "07-DEC-2026",
-      "endDate": "09-DEC-2026",
-      "listingDate": "14-DEC-2026",
-      "priceRange": "70",
-      "minQty": 0,
-      "minAmount": 0,
-      "issueSize": "TBA",
-      "about": "Shreyas Fabtech Limited (SFABTECH) ek SME IPO hai jiska price band 70 aur issue size TBA hai.",
-      "subscription": {
-        "timesSubscribed": 0,
-        "noOfSharesOffered": 0,
-        "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
-      },
-      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SFABTECH&series=SME",
-      "strengths": [
-        "Established domestic market presence",
-        "Issue proceeds planned for growth & working capital"
-      ],
-      "risks": [
-        "Market & valuation sensitivity",
-        "Sector competition and execution risks"
-      ],
-      "aiSummary": {
-        "overviewHinglish": "Shreyas Fabtech Limited (SFABTECH) ek SME IPO hai jiska price band 70 aur issue size TBA hai.",
-        "keyStrengths": [
-          "Established domestic market presence",
-          "Issue proceeds planned for growth & working capital"
-        ],
-        "keyRisks": [
-          "Market & valuation sensitivity",
-          "Sector competition and execution risks"
-        ],
-        "generatedBy": "rule-fallback"
-      },
-      "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "07-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "09-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "14-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-YOGIRAJ",
@@ -1079,7 +1433,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=YOGIRAJ&series=SME",
       "strengths": [
@@ -1103,7 +1463,87 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "07-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "09-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "14-DEC-2026"
+        }
+      ]
+    },
+    {
+      "id": "nse-SFABTECH",
+      "symbol": "SFABTECH",
+      "name": "Shreyas Fabtech Limited",
+      "slug": "sfabtech-ipo",
+      "type": "SME",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "07-DEC-2026",
+      "endDate": "09-DEC-2026",
+      "listingDate": "14-DEC-2026",
+      "priceRange": "70",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Shreyas Fabtech Limited (SFABTECH) ek SME IPO hai jiska price band 70 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SFABTECH&series=SME",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Shreyas Fabtech Limited (SFABTECH) ek SME IPO hai jiska price band 70 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "07-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "09-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "14-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-INTEGRIS",
@@ -1125,7 +1565,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=INTEGRIS&series=EQUITY",
       "strengths": [
@@ -1149,7 +1595,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "04-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "08-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "11-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-TMCINDIA",
@@ -1171,7 +1631,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=TMCINDIA&series=EQUITY",
       "strengths": [
@@ -1195,7 +1661,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "04-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "08-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "11-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-TRAVELPLUS",
@@ -1217,7 +1697,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=TRAVELPLUS&series=EQUITY",
       "strengths": [
@@ -1241,7 +1727,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "04-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "08-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "11-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-SBTAPES",
@@ -1263,7 +1763,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SBTAPES&series=SME",
       "strengths": [
@@ -1287,7 +1793,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "04-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "08-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "11-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-ENCUBE",
@@ -1309,7 +1829,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=ENCUBE&series=EQUITY",
       "strengths": [
@@ -1333,53 +1859,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
-    },
-    {
-      "id": "nse-SWARA",
-      "symbol": "SWARA",
-      "name": "Swara Baby Products Limited",
-      "slug": "swara-ipo",
-      "type": "EQ",
-      "source": "nse",
-      "status": "listed",
-      "startDate": "02-DEC-2026",
-      "endDate": "04-DEC-2026",
-      "listingDate": "09-DEC-2026",
-      "priceRange": "   111",
-      "minQty": 0,
-      "minAmount": 0,
-      "issueSize": "TBA",
-      "about": "Swara Baby Products Limited (SWARA) ek Mainboard IPO hai jiska price band    111 aur issue size TBA hai.",
-      "subscription": {
-        "timesSubscribed": 0,
-        "noOfSharesOffered": 0,
-        "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
-      },
-      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SWARA&series=EQUITY",
-      "strengths": [
-        "Established domestic market presence",
-        "Issue proceeds planned for growth & working capital"
-      ],
-      "risks": [
-        "Market & valuation sensitivity",
-        "Sector competition and execution risks"
-      ],
-      "aiSummary": {
-        "overviewHinglish": "Swara Baby Products Limited (SWARA) ek Mainboard IPO hai jiska price band    111 aur issue size TBA hai.",
-        "keyStrengths": [
-          "Established domestic market presence",
-          "Issue proceeds planned for growth & working capital"
-        ],
-        "keyRisks": [
-          "Market & valuation sensitivity",
-          "Sector competition and execution risks"
-        ],
-        "generatedBy": "rule-fallback"
-      },
-      "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "03-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "07-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "10-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-MONOMARK",
@@ -1401,7 +1895,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=MONOMARK&series=EQUITY",
       "strengths": [
@@ -1425,7 +1925,87 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "02-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "04-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "09-DEC-2026"
+        }
+      ]
+    },
+    {
+      "id": "nse-SWARA",
+      "symbol": "SWARA",
+      "name": "Swara Baby Products Limited",
+      "slug": "swara-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "02-DEC-2026",
+      "endDate": "04-DEC-2026",
+      "listingDate": "09-DEC-2026",
+      "priceRange": "   111",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Swara Baby Products Limited (SWARA) ek Mainboard IPO hai jiska price band    111 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SWARA&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Swara Baby Products Limited (SWARA) ek Mainboard IPO hai jiska price band    111 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "02-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "04-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "09-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-MATANGI",
@@ -1447,7 +2027,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.292Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=MATANGI&series=EQUITY",
       "strengths": [
@@ -1471,7 +2057,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "01-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "03-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "08-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-AJPACK",
@@ -1493,7 +2093,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.293Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=AJPACK&series=SME",
       "strengths": [
@@ -1517,7 +2123,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "01-DEC-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "03-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "08-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-AIRPRO",
@@ -1539,7 +2159,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.293Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=AIRPRO&series=SME",
       "strengths": [
@@ -1563,7 +2189,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "27-NOV-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "01-DEC-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "04-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-FOODLINK",
@@ -1585,7 +2225,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.293Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=FOODLINK&series=EQUITY",
       "strengths": [
@@ -1609,7 +2255,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "26-NOV-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "30-NOV-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "03-DEC-2026"
+        }
+      ]
     },
     {
       "id": "nse-SHREESIDHI",
@@ -1631,7 +2291,13 @@
         "timesSubscribed": 0,
         "noOfSharesOffered": 0,
         "noOfsharesBid": 0,
-        "updatedAt": "2026-12-16T08:55:16.293Z"
+        "category": {
+          "qib": 0,
+          "nii": 0,
+          "retail": 0,
+          "employee": 0
+        },
+        "updatedAt": "2026-12-16T12:51:42.334Z"
       },
       "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SHREESIDHI&series=SME",
       "strengths": [
@@ -1655,7 +2321,21 @@
         "generatedBy": "rule-fallback"
       },
       "gmp": null,
-      "gmpRumor": null
+      "gmpRumor": null,
+      "schedule": [
+        {
+          "event": "IPO Open Date",
+          "date": "25-NOV-2026"
+        },
+        {
+          "event": "IPO Close Date",
+          "date": "27-NOV-2026"
+        },
+        {
+          "event": "Listing Date",
+          "date": "02-DEC-2026"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "name": "IPO Pulse by SJM",
+  "short_name": "IPO Pulse",
+  "description": "Live Indian IPO tracker with subscription, GMP and listing data.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "icons": []
+}

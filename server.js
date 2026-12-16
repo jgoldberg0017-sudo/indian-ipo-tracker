@@ -16,6 +16,10 @@ try {
 }
 
 const app = express();
+app.use((req, res, next) => {
+  res.header("Access-Control-Allow-Origin", "*");
+  next();
+});
 const PORT = process.env.PORT || 3000;
 const DATA_DIR = path.resolve("./data");
 const STORE_FILE = path.join(DATA_DIR, "ipos-cache.json");
@@ -141,6 +145,7 @@ app.get("/api/ipos", (req, res) => {
       count: results.length,
       lastSyncedAt: store.lastSyncedAt,
       lastError: store.lastError,
+      dataFreshness: store.lastSyncedAt ? "live-or-cached" : "not-synced",
     },
     data: results,
   });

@@ -141,7 +141,13 @@ function normalizeNseRecord(item, defaultStatus) {
   const priceRange = item.issuePrice && item.issuePrice !== "-" ? item.issuePrice : item.priceBand || item.priceRange || "TBA";
   const lotSize = Number(item.minBidQuantity || item.lotSize || 0);
   const upperPrice = Number(String(priceRange).split("-").pop()?.replace(/[^0-9.]/g, "")) || 0;
-  const subTimes = Number(item.noOfTime || item.totalSubscription || 0);
+  const subTimes = Number(item.noOfTime || item.totalSubscription || item.overallSubscription || 0);
+  const categorySubscription = {
+    qib: Number(item.qibSubscription || item.qib || item.QIB || 0),
+    nii: Number(item.nioSubscription || item.niiSubscription || item.NII || item.snii || 0),
+    retail: Number(item.retailSubscription || item.retail || item.Retail || 0),
+    employee: Number(item.employeeSubscription || item.employee || 0),
+  };
 
   const gmpRumor = GMP_RUMORS[String(item.symbol || "").toUpperCase()] || null;
   const gmp = gmpRumor ? gmpRumor.mean : null;
@@ -164,10 +170,16 @@ function normalizeNseRecord(item, defaultStatus) {
     minAmount: lotSize > 0 && upperPrice > 0 ? Math.round(lotSize * upperPrice) : 0,
     issueSize: item.issueSize ? `${item.issueSize}` : "TBA",
     about: `${name} public issue on NSE (${type} segment).`,
+    schedule: [
+      { event: "IPO Open Date", date: startDate },
+      { event: "IPO Close Date", date: endDate },
+      { event: "Listing Date", date: item.listingDate || item.linkRemovalDate || "TBA" },
+    ],
     subscription: {
       timesSubscribed: subTimes,
       noOfSharesOffered: Number(item.sharesOffered || item.noOfSharesOffered || 0),
       noOfsharesBid: Number(item.sharesBid || item.noOfsharesBid || 0),
+      category: categorySubscription,
       updatedAt: new Date().toISOString(),
     },
     nseInfoUrl: `https://www.nseindia.com/market-data/issue-information?symbol=${encodeURIComponent(symbol)}&series=${encodeURIComponent(series)}`,
