@@ -81,7 +81,7 @@ async function fetchNseJson(path, cookieHeader = "") {
 const execFileAsync = promisify(execFile);
 
 async function fetchNseWithCurl(path) {
-  const { stdout } = await execFileAsync("curl.exe", [
+  const { stdout } = await execFileAsync(process.platform === "win32" ? "curl.exe" : "curl", [
     "-L",
     "--fail",
     "--silent",

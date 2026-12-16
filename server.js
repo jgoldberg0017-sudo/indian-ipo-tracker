@@ -3,8 +3,17 @@ import fs from "fs/promises";
 import path from "path";
 import express from "express";
 import cron from "node-cron";
-import { syncIndianIposFromExchange } from "./ipofatcher.js";
-import { generateIpoSummary } from "./aiexplainer.js";
+
+let syncIndianIposFromExchange;
+let generateIpoSummary;
+try {
+  await fs.access(path.resolve("./services/ipofatcher.js"));
+  ({ syncIndianIposFromExchange } = await import("./services/ipofatcher.js"));
+  ({ generateIpoSummary } = await import("./services/aiexplainer.js"));
+} catch {
+  ({ syncIndianIposFromExchange } = await import("./ipofatcher.js"));
+  ({ generateIpoSummary } = await import("./aiexplainer.js"));
+}
 
 const app = express();
 const PORT = process.env.PORT || 3000;

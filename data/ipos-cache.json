@@ -1,0 +1,1661 @@
+{
+  "lastSyncedAt": "2026-12-16T08:55:16.293Z",
+  "lastError": null,
+  "ipos": [
+    {
+      "id": "nse-ADD",
+      "symbol": "ADD",
+      "name": "Alps Digital Devices Limited",
+      "slug": "add-ipo",
+      "type": "SME",
+      "source": "nse",
+      "status": "open",
+      "startDate": "15-Dec-2026",
+      "endDate": "17-Dec-2026",
+      "listingDate": "TBA",
+      "priceRange": "Rs.112 to Rs.118",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "3445200",
+      "about": "Alps Digital Devices Limited (ADD) ek SME IPO hai jiska price band Rs.112 to Rs.118 aur issue size 3445200 hai.",
+      "subscription": {
+        "timesSubscribed": 1.42,
+        "noOfSharesOffered": 3445200,
+        "noOfsharesBid": 4909200,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=ADD&series=SME",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Alps Digital Devices Limited (ADD) ek SME IPO hai jiska price band Rs.112 to Rs.118 aur issue size 3445200 hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "median": 0,
+        "mode": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "gmpRumor": {
+        "rumor": true,
+        "mean": 0,
+        "source": "InvestorGain",
+        "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      }
+    },
+    {
+      "id": "nse-DASRA",
+      "symbol": "DASRA",
+      "name": "Dasra Healthcare Limited",
+      "slug": "dasra-ipo",
+      "type": "SME",
+      "source": "nse",
+      "status": "open",
+      "startDate": "15-Dec-2026",
+      "endDate": "17-Dec-2026",
+      "listingDate": "TBA",
+      "priceRange": "Rs.184 to Rs.194",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "3750000",
+      "about": "Dasra Healthcare Limited (DASRA) ek SME IPO hai jiska price band Rs.184 to Rs.194 aur issue size 3750000 hai.",
+      "subscription": {
+        "timesSubscribed": 0.42,
+        "noOfSharesOffered": 3750000,
+        "noOfsharesBid": 1559400,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=DASRA&series=SME",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Dasra Healthcare Limited (DASRA) ek SME IPO hai jiska price band Rs.184 to Rs.194 aur issue size 3750000 hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": {
+        "mean": 25,
+        "min": 25,
+        "max": 25,
+        "median": 25,
+        "mode": 25,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "gmpRumor": {
+        "rumor": true,
+        "mean": 25,
+        "source": "InvestorGain",
+        "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      }
+    },
+    {
+      "id": "nse-SILLVERTON",
+      "symbol": "SILLVERTON",
+      "name": "Sillverton Industries Limited",
+      "slug": "sillverton-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "open",
+      "startDate": "16-Dec-2026",
+      "endDate": "18-Dec-2026",
+      "listingDate": "TBA",
+      "priceRange": "Rs.68 to Rs.72",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "42367648",
+      "about": "Sillverton Industries Limited (SILLVERTON) ek Mainboard IPO hai jiska price band Rs.68 to Rs.72 aur issue size 42367648 hai.",
+      "subscription": {
+        "timesSubscribed": 0.6011568071940174,
+        "noOfSharesOffered": 42367648,
+        "noOfsharesBid": 25469600,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SILLVERTON&series=EQ",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Sillverton Industries Limited (SILLVERTON) ek Mainboard IPO hai jiska price band Rs.68 to Rs.72 aur issue size 42367648 hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": {
+        "mean": 9,
+        "min": 9,
+        "max": 9,
+        "median": 9,
+        "mode": 9,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "gmpRumor": {
+        "rumor": true,
+        "mean": 9,
+        "source": "InvestorGain",
+        "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      }
+    },
+    {
+      "id": "nse-SVATANTRA",
+      "symbol": "SVATANTRA",
+      "name": "Svatantra Microfin Limited",
+      "slug": "svatantra-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "open",
+      "startDate": "16-Dec-2026",
+      "endDate": "18-Dec-2026",
+      "listingDate": "TBA",
+      "priceRange": "Rs.104 to Rs.110",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "142828578",
+      "about": "Svatantra Microfin Limited (SVATANTRA) ek Mainboard IPO hai jiska price band Rs.104 to Rs.110 aur issue size 142828578 hai.",
+      "subscription": {
+        "timesSubscribed": 0.03229925036430734,
+        "noOfSharesOffered": 142828578,
+        "noOfsharesBid": 4613256,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SVATANTRA&series=EQ",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Svatantra Microfin Limited (SVATANTRA) ek Mainboard IPO hai jiska price band Rs.104 to Rs.110 aur issue size 142828578 hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": {
+        "mean": 1.5,
+        "min": 1.5,
+        "max": 1.5,
+        "median": 1.5,
+        "mode": 1.5,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "gmpRumor": {
+        "rumor": true,
+        "mean": 1.5,
+        "source": "InvestorGain",
+        "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      }
+    },
+    {
+      "id": "nse-APPLCONTNR",
+      "symbol": "APPLCONTNR",
+      "name": "APPL Containers Limited",
+      "slug": "applcontnr-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "upcoming",
+      "startDate": "17-Dec-2026",
+      "endDate": "21-Dec-2026",
+      "listingDate": "TBA",
+      "priceRange": "Rs.774 to Rs.819",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "3745000",
+      "about": "APPL Containers Limited (APPLCONTNR) ek Mainboard IPO hai jiska price band Rs.774 to Rs.819 aur issue size 3745000 hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=APPLCONTNR&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "APPL Containers Limited (APPLCONTNR) ek Mainboard IPO hai jiska price band Rs.774 to Rs.819 aur issue size 3745000 hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": {
+        "mean": 26,
+        "min": 26,
+        "max": 26,
+        "median": 26,
+        "mode": 26,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "gmpRumor": {
+        "rumor": true,
+        "mean": 26,
+        "source": "InvestorGain",
+        "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      }
+    },
+    {
+      "id": "nse-CARLINDIA",
+      "symbol": "CARLINDIA",
+      "name": "Carlsberg India Limited",
+      "slug": "carlindia-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "upcoming",
+      "startDate": "17-Dec-2026",
+      "endDate": "21-Dec-2026",
+      "listingDate": "TBA",
+      "priceRange": "Rs.404 to Rs.425",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "86418887",
+      "about": "Carlsberg India Limited (CARLINDIA) ek Mainboard IPO hai jiska price band Rs.404 to Rs.425 aur issue size 86418887 hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=CARLINDIA&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Carlsberg India Limited (CARLINDIA) ek Mainboard IPO hai jiska price band Rs.404 to Rs.425 aur issue size 86418887 hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": {
+        "mean": 97,
+        "min": 97,
+        "max": 97,
+        "median": 97,
+        "mode": 97,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "gmpRumor": {
+        "rumor": true,
+        "mean": 97,
+        "source": "InvestorGain",
+        "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      }
+    },
+    {
+      "id": "nse-HOTELPOLO",
+      "symbol": "HOTELPOLO",
+      "name": "Hotel Polo Towers Limited",
+      "slug": "hotelpolo-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "upcoming",
+      "startDate": "17-Dec-2026",
+      "endDate": "21-Dec-2026",
+      "listingDate": "TBA",
+      "priceRange": "Rs.255 to Rs.268",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "16072573",
+      "about": "Hotel Polo Towers Limited (HOTELPOLO) ek Mainboard IPO hai jiska price band Rs.255 to Rs.268 aur issue size 16072573 hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=HOTELPOLO&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Hotel Polo Towers Limited (HOTELPOLO) ek Mainboard IPO hai jiska price band Rs.255 to Rs.268 aur issue size 16072573 hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "median": 0,
+        "mode": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "gmpRumor": {
+        "rumor": true,
+        "mean": 0,
+        "source": "InvestorGain",
+        "sourceUrl": "https://www.investorgain.com/report/ipo-gmp-live/331/",
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      }
+    },
+    {
+      "id": "nse-UJINPHARMA",
+      "symbol": "UJINPHARMA",
+      "name": "Ujin Pharma Limited",
+      "slug": "ujinpharma-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "upcoming",
+      "startDate": "17-Dec-2026",
+      "endDate": "21-Dec-2026",
+      "listingDate": "TBA",
+      "priceRange": "Rs.145 to Rs.153",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "19151400",
+      "about": "Ujin Pharma Limited (UJINPHARMA) ek Mainboard IPO hai jiska price band Rs.145 to Rs.153 aur issue size 19151400 hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=UJINPHARMA&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Ujin Pharma Limited (UJINPHARMA) ek Mainboard IPO hai jiska price band Rs.145 to Rs.153 aur issue size 19151400 hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-NDRINVIT",
+      "symbol": "NDRINVIT",
+      "name": "NDR InvIT Trust",
+      "slug": "ndrinvit-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "upcoming",
+      "startDate": "18-Dec-2026",
+      "endDate": "22-Dec-2026",
+      "listingDate": "TBA",
+      "priceRange": "Rs.144 to Rs.145",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "52083289",
+      "about": "NDR InvIT Trust (NDRINVIT) ek Mainboard IPO hai jiska price band Rs.144 to Rs.145 aur issue size 52083289 hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=NDRINVIT&series=INVIT",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "NDR InvIT Trust (NDRINVIT) ek Mainboard IPO hai jiska price band Rs.144 to Rs.145 aur issue size 52083289 hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-PRISMOYO",
+      "symbol": "PRISMOYO",
+      "name": "Oravel Stays Limited",
+      "slug": "prismoyo-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "11-DEC-2026",
+      "endDate": "15-DEC-2026",
+      "listingDate": "-",
+      "priceRange": "Rs 12 to Rs.13",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Oravel Stays Limited (PRISMOYO) ek Mainboard IPO hai jiska price band Rs 12 to Rs.13 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=PRISMOYO&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Oravel Stays Limited (PRISMOYO) ek Mainboard IPO hai jiska price band Rs 12 to Rs.13 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-ATOMBERG",
+      "symbol": "ATOMBERG",
+      "name": "Atomberg Technologies Limited",
+      "slug": "atomberg-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "11-DEC-2026",
+      "endDate": "15-DEC-2026",
+      "listingDate": "-",
+      "priceRange": "Rs.120 to Rs.127",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Atomberg Technologies Limited (ATOMBERG) ek Mainboard IPO hai jiska price band Rs.120 to Rs.127 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=ATOMBERG&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Atomberg Technologies Limited (ATOMBERG) ek Mainboard IPO hai jiska price band Rs.120 to Rs.127 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-FIBE",
+      "symbol": "FIBE",
+      "name": "Social Worth Technologies Limited",
+      "slug": "fibe-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "10-DEC-2026",
+      "endDate": "14-DEC-2026",
+      "listingDate": "-",
+      "priceRange": "Rs.170 to Rs.179",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Social Worth Technologies Limited (FIBE) ek Mainboard IPO hai jiska price band Rs.170 to Rs.179 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=FIBE&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Social Worth Technologies Limited (FIBE) ek Mainboard IPO hai jiska price band Rs.170 to Rs.179 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-LALBABA",
+      "symbol": "LALBABA",
+      "name": "Lalbaba Engineering Limited",
+      "slug": "lalbaba-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "10-DEC-2026",
+      "endDate": "14-DEC-2026",
+      "listingDate": "-",
+      "priceRange": "Rs.400 to Rs.422",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Lalbaba Engineering Limited (LALBABA) ek Mainboard IPO hai jiska price band Rs.400 to Rs.422 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=LALBABA&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Lalbaba Engineering Limited (LALBABA) ek Mainboard IPO hai jiska price band Rs.400 to Rs.422 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-INCRDFIN",
+      "symbol": "INCRDFIN",
+      "name": "InCred Holdings Limited",
+      "slug": "incrdfin-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "09-DEC-2026",
+      "endDate": "11-DEC-2026",
+      "listingDate": "16-DEC-2026",
+      "priceRange": "   130",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "InCred Holdings Limited (INCRDFIN) ek Mainboard IPO hai jiska price band    130 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=INCRDFIN&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "InCred Holdings Limited (INCRDFIN) ek Mainboard IPO hai jiska price band    130 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-VERITASFIN",
+      "symbol": "VERITASFIN",
+      "name": "Veritas Finance Limited",
+      "slug": "veritasfin-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "09-DEC-2026",
+      "endDate": "11-DEC-2026",
+      "listingDate": "16-DEC-2026",
+      "priceRange": "   351",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Veritas Finance Limited (VERITASFIN) ek Mainboard IPO hai jiska price band    351 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=VERITASFIN&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Veritas Finance Limited (VERITASFIN) ek Mainboard IPO hai jiska price band    351 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-9AEL29",
+      "symbol": "9AEL29",
+      "name": "Adani Enterprises Limited",
+      "slug": "9ael29-ipo",
+      "type": "DEBT",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "09-DEC-2026",
+      "endDate": "11-DEC-2026",
+      "listingDate": "16-DEC-2026",
+      "priceRange": "  1000",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Adani Enterprises Limited (9AEL29) ek Mainboard IPO hai jiska price band   1000 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=9AEL29&series=DEBT",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Adani Enterprises Limited (9AEL29) ek Mainboard IPO hai jiska price band   1000 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-ACOL",
+      "symbol": "ACOL",
+      "name": "Aditya Creative Ornaments Limited",
+      "slug": "acol-ipo",
+      "type": "SME",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "09-DEC-2026",
+      "endDate": "11-DEC-2026",
+      "listingDate": "16-DEC-2026",
+      "priceRange": "106",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Aditya Creative Ornaments Limited (ACOL) ek SME IPO hai jiska price band 106 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=ACOL&series=SME",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Aditya Creative Ornaments Limited (ACOL) ek SME IPO hai jiska price band 106 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-MEHTAHITEC",
+      "symbol": "MEHTAHITEC",
+      "name": "Mehta Hitech Industries Limited",
+      "slug": "mehtahitec-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "08-DEC-2026",
+      "endDate": "10-DEC-2026",
+      "listingDate": "15-DEC-2026",
+      "priceRange": "   240",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Mehta Hitech Industries Limited (MEHTAHITEC) ek Mainboard IPO hai jiska price band    240 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=MEHTAHITEC&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Mehta Hitech Industries Limited (MEHTAHITEC) ek Mainboard IPO hai jiska price band    240 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-MILEGEARS",
+      "symbol": "MILEGEARS",
+      "name": "Milestone Gears Limited",
+      "slug": "milegears-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "08-DEC-2026",
+      "endDate": "10-DEC-2026",
+      "listingDate": "15-DEC-2026",
+      "priceRange": "   222",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Milestone Gears Limited (MILEGEARS) ek Mainboard IPO hai jiska price band    222 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=MILEGEARS&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Milestone Gears Limited (MILEGEARS) ek Mainboard IPO hai jiska price band    222 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-GUJVICTORY",
+      "symbol": "GUJVICTORY",
+      "name": "Gujarat Victory Forgings Limited",
+      "slug": "gujvictory-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "07-DEC-2026",
+      "endDate": "09-DEC-2026",
+      "listingDate": "14-DEC-2026",
+      "priceRange": "   152",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Gujarat Victory Forgings Limited (GUJVICTORY) ek Mainboard IPO hai jiska price band    152 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=GUJVICTORY&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Gujarat Victory Forgings Limited (GUJVICTORY) ek Mainboard IPO hai jiska price band    152 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-SFABTECH",
+      "symbol": "SFABTECH",
+      "name": "Shreyas Fabtech Limited",
+      "slug": "sfabtech-ipo",
+      "type": "SME",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "07-DEC-2026",
+      "endDate": "09-DEC-2026",
+      "listingDate": "14-DEC-2026",
+      "priceRange": "70",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Shreyas Fabtech Limited (SFABTECH) ek SME IPO hai jiska price band 70 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SFABTECH&series=SME",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Shreyas Fabtech Limited (SFABTECH) ek SME IPO hai jiska price band 70 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-YOGIRAJ",
+      "symbol": "YOGIRAJ",
+      "name": "Yogiraj Powertech Limited",
+      "slug": "yogiraj-ipo",
+      "type": "SME",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "07-DEC-2026",
+      "endDate": "09-DEC-2026",
+      "listingDate": "14-DEC-2026",
+      "priceRange": "81",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Yogiraj Powertech Limited (YOGIRAJ) ek SME IPO hai jiska price band 81 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=YOGIRAJ&series=SME",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Yogiraj Powertech Limited (YOGIRAJ) ek SME IPO hai jiska price band 81 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-INTEGRIS",
+      "symbol": "INTEGRIS",
+      "name": "Integris Medtech Limited",
+      "slug": "integris-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "04-DEC-2026",
+      "endDate": "08-DEC-2026",
+      "listingDate": "11-DEC-2026",
+      "priceRange": "   473",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Integris Medtech Limited (INTEGRIS) ek Mainboard IPO hai jiska price band    473 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=INTEGRIS&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Integris Medtech Limited (INTEGRIS) ek Mainboard IPO hai jiska price band    473 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-TMCINDIA",
+      "symbol": "TMCINDIA",
+      "name": "TMC Transformers (India) Limited",
+      "slug": "tmcindia-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "04-DEC-2026",
+      "endDate": "08-DEC-2026",
+      "listingDate": "11-DEC-2026",
+      "priceRange": "   642",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "TMC Transformers (India) Limited (TMCINDIA) ek Mainboard IPO hai jiska price band    642 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=TMCINDIA&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "TMC Transformers (India) Limited (TMCINDIA) ek Mainboard IPO hai jiska price band    642 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-TRAVELPLUS",
+      "symbol": "TRAVELPLUS",
+      "name": "Travelstack Tech Limited",
+      "slug": "travelplus-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "04-DEC-2026",
+      "endDate": "08-DEC-2026",
+      "listingDate": "11-DEC-2026",
+      "priceRange": "   175",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Travelstack Tech Limited (TRAVELPLUS) ek Mainboard IPO hai jiska price band    175 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=TRAVELPLUS&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Travelstack Tech Limited (TRAVELPLUS) ek Mainboard IPO hai jiska price band    175 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-SBTAPES",
+      "symbol": "SBTAPES",
+      "name": "Shree Balajee Tapes and Packaging Limited",
+      "slug": "sbtapes-ipo",
+      "type": "SME",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "04-DEC-2026",
+      "endDate": "08-DEC-2026",
+      "listingDate": "11-DEC-2026",
+      "priceRange": "114",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Shree Balajee Tapes and Packaging Limited (SBTAPES) ek SME IPO hai jiska price band 114 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SBTAPES&series=SME",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Shree Balajee Tapes and Packaging Limited (SBTAPES) ek SME IPO hai jiska price band 114 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-ENCUBE",
+      "symbol": "ENCUBE",
+      "name": "Encube Ethicals Limited",
+      "slug": "encube-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "03-DEC-2026",
+      "endDate": "07-DEC-2026",
+      "listingDate": "10-DEC-2026",
+      "priceRange": "   657",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Encube Ethicals Limited (ENCUBE) ek Mainboard IPO hai jiska price band    657 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=ENCUBE&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Encube Ethicals Limited (ENCUBE) ek Mainboard IPO hai jiska price band    657 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-SWARA",
+      "symbol": "SWARA",
+      "name": "Swara Baby Products Limited",
+      "slug": "swara-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "02-DEC-2026",
+      "endDate": "04-DEC-2026",
+      "listingDate": "09-DEC-2026",
+      "priceRange": "   111",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Swara Baby Products Limited (SWARA) ek Mainboard IPO hai jiska price band    111 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SWARA&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Swara Baby Products Limited (SWARA) ek Mainboard IPO hai jiska price band    111 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-MONOMARK",
+      "symbol": "MONOMARK",
+      "name": "Monomark Engineering (India) Limited",
+      "slug": "monomark-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "02-DEC-2026",
+      "endDate": "04-DEC-2026",
+      "listingDate": "09-DEC-2026",
+      "priceRange": "    65",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Monomark Engineering (India) Limited (MONOMARK) ek Mainboard IPO hai jiska price band     65 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=MONOMARK&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Monomark Engineering (India) Limited (MONOMARK) ek Mainboard IPO hai jiska price band     65 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-MATANGI",
+      "symbol": "MATANGI",
+      "name": "Matangi Rubber Limited",
+      "slug": "matangi-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "01-DEC-2026",
+      "endDate": "03-DEC-2026",
+      "listingDate": "08-DEC-2026",
+      "priceRange": "   172",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Matangi Rubber Limited (MATANGI) ek Mainboard IPO hai jiska price band    172 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.292Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=MATANGI&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Matangi Rubber Limited (MATANGI) ek Mainboard IPO hai jiska price band    172 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-AJPACK",
+      "symbol": "AJPACK",
+      "name": "A J Packaging Limited",
+      "slug": "ajpack-ipo",
+      "type": "SME",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "01-DEC-2026",
+      "endDate": "03-DEC-2026",
+      "listingDate": "08-DEC-2026",
+      "priceRange": "180",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "A J Packaging Limited (AJPACK) ek SME IPO hai jiska price band 180 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.293Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=AJPACK&series=SME",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "A J Packaging Limited (AJPACK) ek SME IPO hai jiska price band 180 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-AIRPRO",
+      "symbol": "AIRPRO",
+      "name": "Airpro Technology India Limited",
+      "slug": "airpro-ipo",
+      "type": "SME",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "27-NOV-2026",
+      "endDate": "01-DEC-2026",
+      "listingDate": "04-DEC-2026",
+      "priceRange": "99",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Airpro Technology India Limited (AIRPRO) ek SME IPO hai jiska price band 99 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.293Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=AIRPRO&series=SME",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Airpro Technology India Limited (AIRPRO) ek SME IPO hai jiska price band 99 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-FOODLINK",
+      "symbol": "FOODLINK",
+      "name": "Foodlink F&B Holdings (India) Limited",
+      "slug": "foodlink-ipo",
+      "type": "EQ",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "26-NOV-2026",
+      "endDate": "30-NOV-2026",
+      "listingDate": "03-DEC-2026",
+      "priceRange": "   191",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Foodlink F&B Holdings (India) Limited (FOODLINK) ek Mainboard IPO hai jiska price band    191 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.293Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=FOODLINK&series=EQUITY",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Foodlink F&B Holdings (India) Limited (FOODLINK) ek Mainboard IPO hai jiska price band    191 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    },
+    {
+      "id": "nse-SHREESIDHI",
+      "symbol": "SHREESIDHI",
+      "name": "Shree Siddhivinayak Greentech Industries Limited",
+      "slug": "shreesidhi-ipo",
+      "type": "SME",
+      "source": "nse",
+      "status": "listed",
+      "startDate": "25-NOV-2026",
+      "endDate": "27-NOV-2026",
+      "listingDate": "02-DEC-2026",
+      "priceRange": "142",
+      "minQty": 0,
+      "minAmount": 0,
+      "issueSize": "TBA",
+      "about": "Shree Siddhivinayak Greentech Industries Limited (SHREESIDHI) ek SME IPO hai jiska price band 142 aur issue size TBA hai.",
+      "subscription": {
+        "timesSubscribed": 0,
+        "noOfSharesOffered": 0,
+        "noOfsharesBid": 0,
+        "updatedAt": "2026-12-16T08:55:16.293Z"
+      },
+      "nseInfoUrl": "https://www.nseindia.com/market-data/issue-information?symbol=SHREESIDHI&series=SME",
+      "strengths": [
+        "Established domestic market presence",
+        "Issue proceeds planned for growth & working capital"
+      ],
+      "risks": [
+        "Market & valuation sensitivity",
+        "Sector competition and execution risks"
+      ],
+      "aiSummary": {
+        "overviewHinglish": "Shree Siddhivinayak Greentech Industries Limited (SHREESIDHI) ek SME IPO hai jiska price band 142 aur issue size TBA hai.",
+        "keyStrengths": [
+          "Established domestic market presence",
+          "Issue proceeds planned for growth & working capital"
+        ],
+        "keyRisks": [
+          "Market & valuation sensitivity",
+          "Sector competition and execution risks"
+        ],
+        "generatedBy": "rule-fallback"
+      },
+      "gmp": null,
+      "gmpRumor": null
+    }
+  ]
+}
